@@ -1,0 +1,22 @@
+{
+  "card_template": {
+    "type": "carousel",
+    "cards": [
+      {
+        "title": "{{type}}",
+        "description": "Loan ID: {{loanId}} | Tenure: {{tenure}}",
+        "actions": [
+          {
+            "title": "View Details",
+            "type": "button",
+            "payload": {
+              "loan_id": "{{loanId}}",
+              "action": "view_loan_details"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "instructions": "Use this JSON structure in the Dynamic Rich Media node. The system will iterate over the 'optimizedData' array from the projection logic to generate one card per loan."
+}
